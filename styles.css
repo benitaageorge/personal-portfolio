@@ -63,6 +63,13 @@ strong {
     margin-bottom: 1.1rem;
 }
 
+:root {
+    --cursor: #fff4d6;
+    /* light cream for the dot */
+    --cursor-ring: rgba(255, 244, 214, 0.85);
+    /* light ring */
+}
+
 .cursor-dot,
 .cursor-ring {
     position: fixed;
@@ -72,29 +79,31 @@ strong {
     z-index: 9999;
     border-radius: 50%;
     opacity: 0;
-    transition: opacity 0.2s;
+    will-change: transform;
 }
 
 .cursor-dot {
     width: 6px;
     height: 6px;
     margin: -3px 0 0 -3px;
-    background: var(--strong);
+    background: var(--cursor);
+    transition: opacity 0.2s;
 }
 
 .cursor-ring {
-    width: 32px;
-    height: 32px;
-    margin: -16px 0 0 -16px;
-    border: 1.5px solid var(--strong);
-    transition: opacity 0.2s, scale 0.2s
+    width: 34px;
+    height: 34px;
+    margin: -17px 0 0 -17px;
+    border: 1.5px solid var(--cursor-ring);
+    transition: opacity 0.2s, scale 0.3s ease, background-color 0.3s ease;
 }
 
 .cursor-ring.is-hover {
     scale: 1.6;
+    background-color: rgba(255, 244, 214, 0.12);
 }
 
-@media (hover:hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) {
 
     body.has-cursor,
     body.has-cursor a,
