@@ -63,7 +63,45 @@ strong {
     margin-bottom: 1.1rem;
 }
 
+.cursor-dot,
+.cursor-ring {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
 
+.cursor-dot {
+    width: 6px;
+    height: 6px;
+    margin: -3px 0 0 -3px;
+    background: var(--strong);
+}
+
+.cursor-ring {
+    width: 32px;
+    height: 32px;
+    margin: -16px 0 0 -16px;
+    border: 1.5px solid var(--strong);
+    transition: opacity 0.2s, scale 0.2s
+}
+
+.cursor-ring.is-hover {
+    scale: 1.6;
+}
+
+@media (hover:hover) and (pointer: fine) {
+
+    body.has-cursor,
+    body.has-cursor a,
+    body.has-cursor button {
+        cursor: none;
+    }
+}
 
 .logo.placeholder {
     background: var(--logo-bg);
