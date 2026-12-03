@@ -10,7 +10,7 @@ if (hasMouse) {
     let last = performance.now();
 
     const dotEase = reduceMotion ? 1 : 0.35;
-    const ringEase = reduceMotion ? 1 : 0.1;
+    const ringEase = reduceMotion ? 1 : 0.2;
 
     document.addEventListener("mousemove", (e) => {
         mouseX = e.clientX;
