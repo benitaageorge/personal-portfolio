@@ -62,11 +62,16 @@ strong {
     display: flex;
     gap: 0.75rem;
     align-items: center;
-    margin-bottom: 1.1rem;
+    margin-bottom: 0.6rem;
 }
 
 :root {
     --cursor: #ecd08f;
+    --cursor-ring: rgba(255, 244, 214, 0.85);
+}
+
+:root {
+    --cursor: #c5a343;
     --cursor-ring: rgba(255, 244, 214, 0.85);
 }
 
@@ -76,9 +81,7 @@ strong {
     top: 0;
     left: 0;
     margin: 0;
-    /* remove the old negative margins */
     translate: -50% -50%;
-    /* centers each element on its own middle */
     pointer-events: none;
     z-index: 9999;
     border-radius: 50%;
@@ -97,15 +100,10 @@ strong {
     width: 24px;
     height: 24px;
     border: 1.5px solid var(--cursor-ring);
-    transition: opacity 0.2s, scale 0.3s ease, background-color 0.3s ease;
+    transition: opacity 0.2s, scale 0.3s ease, background-color: 0.3s ease;
 }
 
-.cursor-ring.is-hover {
-    scale: 1.6;
-    background-color: #fff4d6;
-}
-
-@media (hover: hover) and (pointer: fine) {
+@media(hover:hover) and (pointer:fine) {
 
     body.has-cursor,
     body.has-cursor a,
@@ -127,9 +125,12 @@ strong {
 
 .role-desc {
     font: weight 300;
-    color: #ecd08f
+    font-size: 0.85rem;
+    color: #d4bd87
 }
-
+.what-i-actually-do{
+    color: #f4d98a;
+}
 a {
     color: var(--strong);
 }
