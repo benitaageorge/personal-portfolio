@@ -126,11 +126,13 @@ strong {
 .role-desc {
     font: weight 300;
     font-size: 0.85rem;
-    color: #d4bd87
+    color: #d4bd87;
 }
-.what-i-actually-do{
+
+.what-i-actually-do {
     color: #f4d98a;
 }
+
 a {
     color: var(--strong);
 }
@@ -138,4 +140,29 @@ a {
 a:focus-visible {
     outline: 2px solid var(--strong);
     outline-offset: 3px;
+}
+
+footer {
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    font-size: 0.8rem;
+}
+
+footer a {
+    color: #d4bd87;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.2s, color 0.2s;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    color: #ebdbb8;
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
