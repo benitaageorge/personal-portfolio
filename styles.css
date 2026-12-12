@@ -205,9 +205,15 @@ footer a:focus-visible {
     text-decoration: underline;
     text-underline-offset: 3px;
     cursor: pointer;
+    transition: color 0.25s ease;
 }
 
 .intro-toggle:focus-visible {
     outline: 2px solid var(--strong);
     outline-offset: 3px;
+}
+
+.intro-toggle:hover,
+.intro-toggle:focus-visible {
+    color: #8d732b;
 }

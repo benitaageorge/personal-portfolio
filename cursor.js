@@ -109,6 +109,7 @@ const introBody = document.getElementById("intro-body");
 const introToggle = document.getElementById("intro-toggle");
 
 introToggle.addEventListener("click", () => {
+    console.log("toggle clicked")
     const closing = !introBody.classList.contains("closed");
     introBody.classList.toggle("closed", closing);
     introToggle.textContent = closing ? "open" : "close";
