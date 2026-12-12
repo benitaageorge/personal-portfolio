@@ -13,26 +13,38 @@
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
-<div class="cursor-dot"></div>
-<div class="cursor-ring"></div>
-<script src="cursor.js"></script>
 
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
     <main>
-        <div class="name-wrap">
+        <div class="name-warp">
             <h1>benita george</h1>
             <!--<img class="name-photo" src="photos/benitaphoto.jpeg" alt="a photo of me !!">-->
         </div>
-        <p>hi! i'm <strong>benita george</strong> and i love doing a little bit of everything</p>
-        <p>if you'd have told me a year ago i'd be learning engineering and having fun, i would've laughed at you. but
-            alas, that is my present now. i never expected engineering as a path: funnily enough, i still don't know
-            what to expect, but that doesn't stop me from trying out everything and anything i can.</p>
-        <p>i've tried my hand at web development, ui/ux, graphic design, game development, machine learning, data
-            analytics and electronics.</p>
-        <p>and i don't intend to stop there either. my goal is to embarass myself as much as humanly possible, whether
-            that means entering a hardware hackathon with little to no knowledge (that happened last week), or trying
-            out an entirely new domain, i'm here to poke, prod and tinker at everything i see and experience.</p>
-        <p>- benita &nbsp;close</p>
+        <div class="intro-body" id="intro-body">
+            <div>
+                <p>hi! i'm <strong>benita george</strong> and i love doing a little bit of everything</p>
+                <p>if you'd have told me a year ago i'd be learning engineering and having fun, i would've laughed at
+                    you.
+                    but
+                    alas, that is my present now. i never expected engineering as a path: funnily enough, i still don't
+                    know
+                    what to expect, but that doesn't stop me from trying out everything and anything i can.</p>
+                <p>i've tried my hand at web development, ui/ux, graphic design, game development, machine learning,
+                    data
+                    analytics and electronics.</p>
+                <p>and i don't intend to stop there either. my goal is to embarass myself as much as humanly possible,
+                    whether
+                    that means entering a hardware hackathon with little to no knowledge (that happened last week), or
+                    trying
+                    out an entirely new domain, i'm here to poke, prod and tinker at everything i see and experience.
+                </p>
+
+            </div>
+        </div>
+        <p>- benita &nbsp;<button class="intro-toggle" id="intro-toggle" type="button" aria-expanded="true"
+                aria-controls="intro-body">close</button></p>
         <h2>currently</h2>
         <div class="role">
             <!--<img class="logo" src="logos/tedxrsetlogo.jpg" alt="TEDxRSET Logo"></span>-->
@@ -92,10 +104,11 @@
         </div>
     </main>
     <footer>
-        <a href="" target="_blank" rel="noopener">Github</a>
-        <a href="" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="" target="_blank" rel="noopener">Email</a>
+        <a href="https://github.com/benitaageorge" target="_blank" rel="noopener">Github</a>
+        <a href="https://www.linkedin.com/in/benita-george/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="benitaageorge@gmail.com" target="_blank" rel="noopener">Email</a>
     </footer>
+    <script src="cursor.js"></script>
 </body>
 
 
